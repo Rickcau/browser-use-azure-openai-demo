@@ -1,0 +1,74 @@
+# ---- Secrets / local config ----
+# Never commit the real .env — it may contain endpoints, deployment names,
+# or other tenant-specific info. Commit .env.example instead.
+.env
+.env.*
+!.env.example
+
+# ---- Python virtual environment ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Python bytecode & caches ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ---- Build / packaging artifacts ----
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# ---- Test / lint / type-check caches ----
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Browser-use runtime artifacts ----
+# browser-use can produce agent traces, recordings, screenshots, and
+# conversation history depending on how it's configured. Keep them local.
+agent_history/
+conversation/
+recordings/
+screenshots/
+traces/
+*.trace
+*.har
+
+# ---- Playwright ----
+.playwright/
+playwright-report/
+test-results/
+
+# ---- Azure CLI / identity local caches (if any land in the project) ----
+.azure/
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- OS noise ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Logs ----
+*.log
+logs/

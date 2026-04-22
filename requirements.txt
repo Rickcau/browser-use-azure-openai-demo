@@ -1,0 +1,3 @@
+browser-use
+azure-identity
+python-dotenv
